@@ -16,6 +16,30 @@ Let's create a command with 'example' name that only can be used on the register
 Command command = new Command("example", CommandType.SERVER)
 ```
 ### Adding limitations to command
+The first limitation that we adding to the command is the place limitation that is specified by the command's type.
+- [`SERVER`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandType.html#SERVER): The command will only be available on the servers where the command have been registered.
+- [`PM`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandType.html#PM): The command will only be available in private.
+- [`BOTH`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandType.html#BOTH): The command will be available in private and also on the servers where the command have been registered.
+
+Limitations are like white and blacklists. Every limitation can be specified as allowing or disallowing. Disallowing is more powerful than allowing, so if both are specified, the disallowed limitation will be applicated.
+
+**User limitation**<br>
+Command usage can be limited directly for users.
+- Allowing: `Command#setAllowedUsers(User...)`
+- Disallowing: `Command#setNotAllowedUsers(User...)`
+
+**Role limitation**<br>
+If this limitation is specified the command sending depends on that the sender has the role or not. In the first argument it can be specified if the sender needs to has all the roles that the command contains or just enough has one of them.
+- Setting roles: `Command#setRoles(boolean, Role...)`
+
+**Channel and category limitation**<br>
+If the command is should to work only in some channels or categories, then can be limited with this.
+- Allowing categories: `Command#setAllowedCategories(Category...)`
+- Disallowing categories: `Command#setNotAllowedCategories(Category...)`
+- Allowing channels: `Command#setAllowedChannels(TextChannel...)`
+- Disallowing channels: `Command#setNotAllowedChannels(TextChannel...)`
+
+### Adding arguments to the command 
 
 ### Adding action listener to the command
 
