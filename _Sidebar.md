@@ -1,5 +1,4 @@
-[Command]()
-___
+# [Command]()
  - [Creating]()
  - [Limitations]()
  - [Registering]()
