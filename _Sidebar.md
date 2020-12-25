@@ -1,4 +1,4 @@
-- [Command]()
-  - [Creating]()
-  - [Limitations]()
-  - [Registering]()
+- # [Command]()
+  - ### [Creating]()
+  - ### [Limitations]()
+  - ### [Registering]()
