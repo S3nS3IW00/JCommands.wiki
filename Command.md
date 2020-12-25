@@ -25,19 +25,19 @@ Limitations are like white and blacklists. Every limitation can be specified as 
 
 **User limitation**<br>
 Command usage can be limited directly for users.
-- Allowing: `Command#setAllowedUsers(User...)`
-- Disallowing: `Command#setNotAllowedUsers(User...)`
+- Allowing: [`Command#setAllowedUsers(User...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#setAllowedUsers-org.javacord.api.entity.user.User...-)
+- Disallowing: [`Command#setNotAllowedUsers(User...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#setNotAllowedUsers-org.javacord.api.entity.user.User...-)
 
 **Role limitation**<br>
 If this limitation is specified the command sending depends on that the sender has the role or not. In the first argument it can be specified if the sender needs to has all the roles that the command contains or just enough has one of them.
-- Setting roles: `Command#setRoles(boolean, Role...)`
+- Setting roles: [`Command#setRoles(boolean, Role...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#setRoles-boolean-org.javacord.api.entity.permission.Role...-)
 
 **Channel and category limitation**<br>
 If the command is should to work only in some channels or categories, then can be limited with this.
-- Allowing categories: `Command#setAllowedCategories(Category...)`
-- Disallowing categories: `Command#setNotAllowedCategories(Category...)`
-- Allowing channels: `Command#setAllowedChannels(TextChannel...)`
-- Disallowing channels: `Command#setNotAllowedChannels(TextChannel...)`
+- Allowing categories: [`Command#setAllowedCategories(Category...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#setAllowedCategories-org.javacord.api.entity.channel.ChannelCategory...-)
+- Disallowing categories: [`Command#setNotAllowedCategories(Category...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#setNotAllowedCategories-org.javacord.api.entity.channel.ChannelCategory...-)
+- Allowing channels: [`Command#setAllowedChannels(TextChannel...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#setAllowedChannels-org.javacord.api.entity.channel.TextChannel...-)
+- Disallowing channels: [`Command#setNotAllowedChannels(TextChannel...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#setNotAllowedChannels-org.javacord.api.entity.channel.TextChannel...-)
 
 ### Adding arguments to the command 
 
@@ -47,7 +47,7 @@ If the command is should to work only in some channels or categories, then can b
 
 ### Registering the command
 The command need to be registered otherwise the handler will not know that this command is exist. You can do it by two ways:
-1. `MessageCommandHandler#registerCommand(Command, Server...)`
+1. [`MessageCommandHandler#registerCommand(Command, Server...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/MessageCommandHandler.html#registerCommand-me.s3ns3iw00.jcommands.Command-org.javacord.api.entity.server.Server...-)
 2. `MessageCommandHandler#registerCommand(CommandBuilder, Server...)`
 
 They are only different at the first argument. You need to specify server(s) where you want to the commands get registered if your command's type is NOT [`PM`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandType.html#PM) and you want to register the command on one server at least.
