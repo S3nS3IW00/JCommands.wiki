@@ -1,4 +1,3 @@
-## Registering the command
 The command need to be registered otherwise the handler will not know that this command is exist. You can do it by two ways:
 1. [`MessageCommandHandler#registerCommand(Command, Server...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/MessageCommandHandler.html#registerCommand-me.s3ns3iw00.jcommands.Command-org.javacord.api.entity.server.Server...-)
 2. `MessageCommandHandler#registerCommand(CommandBuilder, Server...)`
