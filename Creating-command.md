@@ -5,3 +5,8 @@ Let's create a command with 'example' name that only can be used on the register
 ```java
 Command command = new Command("example", CommandType.SERVER)
 ```
+
+The first limitation that we adding to the command is the place limitation that is specified by the command's type.
+- [`SERVER`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandType.html#SERVER): The command will only be available on the servers where the command have been registered.
+- [`PM`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandType.html#PM): The command will only be available in private.
+- [`BOTH`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandType.html#BOTH): The command will be available in private and also on the servers where the command have been registered.
