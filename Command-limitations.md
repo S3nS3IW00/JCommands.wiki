@@ -1,4 +1,4 @@
-Limitations are like white and blacklists. Every limitation can be specified as allowing or disallowing. Disallowing is more powerful than allowing, so if both are specified, the disallowed limitation will be applicated. If neither is specified everything is allowed by default.
+Limitations are like white and blacklists. Every limitation can be specified as allowing or disallowing. Disallowing is more powerful than allowing, so if both are specified, the disallowing will be applicated. If neither is specified everything is allowed by default.
 
 ### User limitation
 Command usage can be limited directly for users.
