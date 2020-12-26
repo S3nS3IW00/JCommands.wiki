@@ -1,4 +1,3 @@
-## Description
 The command is a message starts with a unique character (named command character) and followed by an expression that is a short word in general that describes the command itself.
 
 Commands usage can be limited by the following aspects:
