@@ -1,4 +1,3 @@
-## Action listener
 Action listener stands for to manage user inputs from each command. The listener give you a lot of information about the event to be able to handle it properly:
 - The instance of the user who sent the command,
 - An array that contains the unmodified input separated by spaces,
