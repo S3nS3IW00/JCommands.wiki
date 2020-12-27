@@ -1,0 +1,1 @@
+Error listener stands for to handler errors from the commands. Just like the the action listener the error listener also provides a lot of information that makes error handling easy.
