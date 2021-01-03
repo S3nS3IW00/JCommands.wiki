@@ -55,4 +55,4 @@ If the command is should to work only in some channels or categories, then can b
 
 <sup>2</sup>: To make this limitation works also in private the role source needs to be set as the first explanation describes. Since [`GlobalCommand`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/type/GlobalCommand.html) is an extended version of [`PrivateCommand`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/type/PrivateCommand.html) the same method can be found in both class.
 
-<sup>3-4</sup>: Not working in private message.
+<sup>3-4</sup>: The limitation will be ignored in private message.
