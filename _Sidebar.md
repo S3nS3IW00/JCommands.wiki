@@ -7,4 +7,5 @@
 - [Registering](https://github.com/S3nS3IW00/JCommands/wiki/Registering-command)
 # [Argument]()
 - [Types]()
+- [Converters]()
 - [Creating custom]()
