@@ -13,7 +13,7 @@ If the command is should to work only in some channels or categories, then can b
 - Category limitation: [`CategoryLimitable#setCategories(boolean, Category...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/limitation/CategoryLimitable.html#setCategories-boolean-org.javacord.api.entity.channel.ChannelCategory...-)
 - Allowing channels: [`ChannelLimitable#setChannels(boolean, TextChannel...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/limitation/ChannelLimitable.html#setChannels-boolean-org.javacord.api.entity.channel.TextChannel...-)
 
-### Command types and its possible limitations
+## Command types and its possible limitations
 <table>
     <thead>
         <tr>
