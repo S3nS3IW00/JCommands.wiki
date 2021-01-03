@@ -1,7 +1,7 @@
 # [Command](https://github.com/S3nS3IW00/JCommands/wiki/Command)
 - [Creating](https://github.com/S3nS3IW00/JCommands/wiki/Creating-command)
 - [Limitations](https://github.com/S3nS3IW00/JCommands/wiki/Command-limitations)
-- [Error listener]()
+- [Error listener](https://github.com/S3nS3IW00/JCommands/wiki/Error-listener)
 - [Action listener](https://github.com/S3nS3IW00/JCommands/wiki/Action-listener)
 - [Builder](https://github.com/S3nS3IW00/JCommands/wiki/Command-builder)
 - [Registering](https://github.com/S3nS3IW00/JCommands/wiki/Registering-command)
