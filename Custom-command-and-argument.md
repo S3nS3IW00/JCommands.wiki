@@ -3,7 +3,7 @@ In the following example we will creating a custom command with a custom argumen
 ## Creating step by step
 Our command will be a [`PrivateCommand`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/type/PrivateCommand.html) and its argument will expect some personal data like name and age, and its result will be a `Person` that contains these data.
 
-1. Create the result class
+### 1. Create the result class
 ```java
 public class Person {
 
@@ -34,7 +34,7 @@ public class Person {
     }
 }
 ```
-2. Create converter
+### 2. Create converter
 ```java
 public class PersonConverter implements ArgumentResultConverter {
 
@@ -46,7 +46,7 @@ public class PersonConverter implements ArgumentResultConverter {
     }
 }
 ```
-3. Create argument
+### 3. Create argument
 ```java
 public class PersonArgument extends RegexArgument {
 
@@ -56,7 +56,7 @@ public class PersonArgument extends RegexArgument {
 
 }
 ```
-4. Create command with action listener
+### 4. Create command with action listener
 ```java
 public class PersonCommand extends PrivateCommand implements CommandAction {
 
@@ -75,11 +75,10 @@ public class PersonCommand extends PrivateCommand implements CommandAction {
     }
 }
 ```
-5. Register the converter and the command
+### 5. Register the converter and the command
 ```java
 CommandHandler.registerArgumentConverter(Person.class, new PersonConverter());
 CommandHandler.registerPrivateCommand(new PersonCommand());
 ```
-6. Ready to go! Testing
-
+### 6. Ready to go! Testing
 ![Person command in action](https://imgur.com/xOUQ1Jo.png)
