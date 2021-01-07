@@ -22,7 +22,7 @@ Just like the commands the converters also need to be registered. This can be do
 
 ## List of the default converters
 - Default types
-  - Boolean, Byte, Short, Integer, Long, Float, Double, Matcher
+  - String, Boolean, Byte, Short, Integer, Long, Float, Double, Matcher
 - Other types:
   - User ([`MentionConverter`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/converter/type/MentionConverter.html))
   - ServerChannel ([`ChannelConverter`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/converter/type/ChannelConverter.html))
