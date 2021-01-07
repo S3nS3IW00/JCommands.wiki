@@ -61,7 +61,7 @@ public class PersonArgument extends RegexArgument {
 public class PersonCommand extends PrivateCommand implements CommandAction {
 
     public PersonCommand() {
-        super("person"); // Default constructor with the command name as parameter
+        super("person"); // Default constructor with the command's name as parameter
         addArguments(new PersonArgument("firstname,lastname,age,dateofbirth(YYYY-MM-DD)"));
         setAction(this); // Set this class itself as action listener
     }
