@@ -8,4 +8,4 @@
 # [Argument](https://github.com/S3nS3IW00/JCommands/wiki/Argument)
 - [Types](https://github.com/S3nS3IW00/JCommands/wiki/Argument-types)
 - [Converters](https://github.com/S3nS3IW00/JCommands/wiki/Converters)
-- [Creating custom]()
+- [Creating custom](https://github.com/S3nS3IW00/JCommands/wiki/Creating-custom-argument)
