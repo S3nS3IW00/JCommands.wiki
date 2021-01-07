@@ -6,4 +6,15 @@ For example:
 ```
 
 ## Adding arguments to command
-JCommands allows you to specify multiple opportunities for one argument.
+JCommands allows you to specify multiple opportunities for one argument. This is useful when the command has multiple functionality. Multiple arguments can be specified for each index that the user can choose from.
+
+To add arguments: [`Command#addArguments(Argument...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#addArguments-me.s3ns3iw00.jcommands.argument.Argument...-)
+
+### Example
+In the following example there is a command that has two different arguments. In the second argument the user can choose between the two different values.
+```java
+command.addArguments(new Argument("which"));
+command.addArguments(new Argument("this"), new Argument("that")); // OR new MultipleArgument("this", "that")
+```
+
+Valid usage of the command with the arguments: `/command which this` OR `/command which that`
