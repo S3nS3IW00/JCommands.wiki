@@ -13,8 +13,8 @@ To add arguments: [`Command#addArguments(Argument...)`](https://s3ns3iw00.github
 ### Example
 In the following example there is a command that has two different arguments. In the second argument the user can choose between the two different values.
 ```java
-command.addArguments(new Argument("which"));
-command.addArguments(new Argument("this"), new Argument("that")); // OR new MultipleArgument("this", "that")
+command.addArguments(new ConstantArgument("which"));
+command.addArguments(new ConstantArgument("this"), new ConstantArgument("that")); // OR new MultipleArgument("this", "that")
 ```
 
 Valid usage of the command with the arguments: `/command which this` OR `/command which that`
