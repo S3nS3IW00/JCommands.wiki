@@ -14,4 +14,4 @@ If we want to get the result, we can do it by the following way inside the actio
 // Assume that this is the first argument of the command
 int number = args[0].get();
 ```
-> NOTE: Only some type has converter. The list of the default converters can be found [here](https://github.com/S3nS3IW00/JCommands/wiki/Converters/_edit#list-of-the-default-converters). For other types you need to register custom converter.
+> NOTE: Only some type has converter. The list of the default converters can be found [here](https://github.com/S3nS3IW00/JCommands/wiki/Converters#list-of-the-default-converters). For other types you need to register custom converter.
