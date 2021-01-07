@@ -1,7 +1,7 @@
 Converters are used when an argument's value need to be converted to a custom type. Almost all the regex based arguments use converter.
 
 ## Creating converter
-To create a converter you need to create a [`ArgumentResultConverter`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/converter/ArgumentResultConverter.html) object or a class that implements this interface.
+To create a converter you need to create an [`ArgumentResultConverter`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/converter/ArgumentResultConverter.html) object or a class that implements this interface.
 1. Lambda expression
 ```java
 ArgumentResultConverter numberConverter = value -> Integer.parseInt(value);
