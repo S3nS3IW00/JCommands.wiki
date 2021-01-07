@@ -6,6 +6,6 @@
 - [Builder](https://github.com/S3nS3IW00/JCommands/wiki/Command-builder)
 - [Registering](https://github.com/S3nS3IW00/JCommands/wiki/Registering-command)
 # [Argument](https://github.com/S3nS3IW00/JCommands/wiki/Argument)
-- [Types]()
+- [Types](https://github.com/S3nS3IW00/JCommands/wiki/Argument-types)
 - [Converters]()
 - [Creating custom]()
