@@ -9,3 +9,5 @@
 - [Types](https://github.com/S3nS3IW00/JCommands/wiki/Argument-types)
 - [Converters](https://github.com/S3nS3IW00/JCommands/wiki/Converters)
 - [Creating custom](https://github.com/S3nS3IW00/JCommands/wiki/Creating-custom-argument)
+---
+- [Custom command and argument](https://github.com/S3nS3IW00/JCommands/wiki/Custom-command-and-argument)
