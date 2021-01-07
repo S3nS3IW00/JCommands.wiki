@@ -19,3 +19,11 @@ public class NumberConverter implements ArgumentResultConverter {
 
 ## Registering converter
 Just like the commands the converters also need to be registered. This can be done with the [`CommandHandler#registerArgumentConverter(Class<?>, ArgumentResultConverter)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandHandler.html#registerArgumentConverter-java.lang.Class-me.s3ns3iw00.jcommands.argument.converter.ArgumentResultConverter-) with the class of the type the value will be converted to and the converter itself as parameter.
+
+## List of the default converters
+- Default types
+  - Boolean, Byte, Short, Integer, Long, Float, Double, Matcher
+- Other types:
+  - User ([`MentionConverter`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/converter/type/MentionConverter.html))
+  - ServerChannel ([`ChannelConverter`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/converter/type/ChannelConverter.html))
+  - URL ([`URLConverter`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/converter/type/URLConverter.html))
