@@ -5,7 +5,7 @@
 - [Action listener](https://github.com/S3nS3IW00/JCommands/wiki/Action-listener)
 - [Builder](https://github.com/S3nS3IW00/JCommands/wiki/Command-builder)
 - [Registering](https://github.com/S3nS3IW00/JCommands/wiki/Registering-command)
-# [Argument]()
+# [Argument](https://github.com/S3nS3IW00/JCommands/wiki/Argument)
 - [Types]()
 - [Converters]()
 - [Creating custom]()
