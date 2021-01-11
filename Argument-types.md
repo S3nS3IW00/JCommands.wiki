@@ -1,4 +1,4 @@
-There are so many useful prewritten argument types that can be used while creating a command. Every argument has a result that can be optained inside the action listener. The result depends on the type that is specified in the argument.
+There are a lot of useful prewritten argument types that can be used while creating a command. Every argument has a result that can be optained inside the action listener. The result depends on the type that is specified in the argument.
 
 ## Simple arguments
 The default argument is the [`ConstantArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ConstantArgument.html)  that expects a string as name and only accepts the value that equals with its name. Another simple argument is the [`MultiArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/MultiArgument.html) that expects a listing of strings as possible names and only accepts the value that equals with one of that names.
