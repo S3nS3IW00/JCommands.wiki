@@ -5,7 +5,7 @@ Command usage can be limited directly for users. That this limitation is an allo
 - Usage: [`UserLimitable#setUsers(boolean, User...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/limitation/UserLimitable.html#setUsers-boolean-org.javacord.api.entity.user.User...-)
 
 ### Role limitation
-If this limitation is specified the command sending depends on that the sender has the role or not. In the first argument it can be specified if the sender needs to has all the roles that the command contains or just enough has one of them.
+If this limitation is specified the command sending depends on that the sender has the role or not. In the first argument it can be specified if the sender needs to has all the roles that the command contains or just enough to has one of them.
 - Usage: [`RoleLimitable#setRoles(boolean, Role...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/limitation/RoleLimitable.html#setRoles-boolean-org.javacord.api.entity.permission.Role...-)
 
 ### Channel and category limitation
