@@ -1,4 +1,4 @@
-Error listener allows you to create custom functions for every error type that can be triggered by the users. Just like the the action listener the error listener also provides a lot of information that makes error handling easy.
+Error listener allows you to create custom functions for every error type that can be triggered by the users. Just like the action listener the error listener also provides a lot of information that makes error handling easy.
 
 - Type of the error (See [`CommandErrorType`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandErrorType.html) for more information),
 - The instance of the command,
