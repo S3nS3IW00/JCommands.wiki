@@ -11,7 +11,7 @@ If this limitation is specified the command sending depends on that the sender h
 ### Channel and category limitation
 If the command is should to work only in some channels or categories, then can be limited with this. That this limitation is an allowing or disallowing depends on the first argument.
 - Category limitation: [`CategoryLimitable#setCategories(boolean, Category...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/limitation/CategoryLimitable.html#setCategories-boolean-org.javacord.api.entity.channel.ChannelCategory...-)
-- Allowing channels: [`ChannelLimitable#setChannels(boolean, TextChannel...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/limitation/ChannelLimitable.html#setChannels-boolean-org.javacord.api.entity.channel.TextChannel...-)
+- Channel limitation: [`ChannelLimitable#setChannels(boolean, TextChannel...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/limitation/ChannelLimitable.html#setChannels-boolean-org.javacord.api.entity.channel.TextChannel...-)
 
 ## Command types and its possible limitations
 <table>
