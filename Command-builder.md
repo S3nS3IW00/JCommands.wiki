@@ -8,7 +8,6 @@ testCommand.setAction((sender, raw, args, msg, source) -> {
     String something = args[0].get();
     source.sendMessage(something);
 });
-CommandHandler.registerPrivateCommand(testCommand);
 ```
 - With builder:
 ```java
@@ -18,5 +17,4 @@ PrivateCommandBuilder testCommandBuilder = new PrivateCommandBuilder("test")
         String something = args[0].get();
         source.sendMessage(something);
     });
-CommandHandler.registerPrivateCommand(testCommandBuilder);
 ```
