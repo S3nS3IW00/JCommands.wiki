@@ -17,4 +17,4 @@ command.addArguments(new ConstantArgument("which"));
 command.addArguments(new ConstantArgument("this"), new ConstantArgument("that")); // OR new MultipleArgument("this", "that")
 ```
 
-Valid usage of the command with the arguments: `/command which this` OR `/command which that`
+Valid usage of the command with the arguments: `/command which this` and `/command which that`
