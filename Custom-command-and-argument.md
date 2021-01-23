@@ -51,6 +51,7 @@ public class PersonConverter implements ArgumentResultConverter {
 public class PersonArgument extends RegexArgument {
 
     public PersonArgument(String name) {
+        // format: firstname,lastname,age,dateofbirth
         super(name, "([A-Z][a-z]{1,16}),([A-Z][a-z]{1,16}),([0-9]|[1-9][0-9]),(\\d\\d\\d\\d-\\d\\d-\\d\\d)", Person.class);
     }
 
