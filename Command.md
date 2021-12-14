@@ -1,4 +1,4 @@
-The command is a message starts with a unique character (named command character) and followed by an expression that is a short word in general that describes the command itself.
+JCommands using the built-in command system of Discord called Application Commands.
 
 Commands usage can be limited by the following aspects:
 - Places like servers or private message
