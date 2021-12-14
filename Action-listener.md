@@ -1,15 +1,13 @@
-Action listener stands for to manage user inputs from each command. The listener give you a lot of information about the event to be able to handle it properly:
+Action listener is to manage user inputs from each command. The listener give you a lot of information about the event to be able to handle it properly:
 - The instance of the user who sent the command,
-- An array that contains the unmodified input separated by spaces,
 - An array that contains the converted results from the separated inputs corresponding to the arguments,
-- The message that contains the command itself,
-- And the messageable source where the message is from. It can be used to send a respond.
+- A responder to be able to respond to event
 
 ### Creating action listener
 To create a listener you need to create a new [`CommandAction`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandAction.html) object. It can be done with two different ways:
 1. Lambda expression
 ```java
-CommandAction exampleAction = (sender, raw, args, msg, source) -> {
+CommandAction exampleAction = (sender, args, responder) -> {
     // do something
 };
 ```
@@ -18,7 +16,7 @@ CommandAction exampleAction = (sender, raw, args, msg, source) -> {
 public class ExampleAction implements CommandAction {
 
     @Override
-    public void onCommand(User sender, String[] raw, ArgumentResult[] args, Message msg, Messageable source) {
+    public void onCommand(User sender, ArgumentResult[] args, CommandResponder responder) {
         // do something
     }
 }
