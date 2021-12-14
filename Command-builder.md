@@ -1,20 +1,24 @@
-Each command has its own builder such as [`PrivateCommandBuilder`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/builder/PrivateCommandBuilder.html), [`ServerCommandBuilder`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/builder/ServerCommandBuilder.html) and [`GlobalCommandBuilder`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/builder/GlobalCommandBuilder.html). Builders chain all the methods together, so you can create the command as one statement with avoided variable name repetition and semicolon at the end of every line.
+Builders chain all the methods together, so you can create the command as one statement with avoided variable name repetition and semicolon at the end of every line. To create a command with builder just make an instance of [`ServerCommandBuilder`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/builder/ServerCommandBuilder.html).
 
 - Without it:
 ```java
-PrivateCommand testCommand = new PrivateCommand("test");
+ServerCommand testCommand = new ServerCommand("test", "This is a test");
 testCommand.addArguments(new StringArgument("write something here"));
-testCommand.setAction((sender, raw, args, msg, source) -> {
+testCommand.setAction((sender, args, responder) -> {
     String something = args[0].get();
-    source.sendMessage(something);
+    responder.respondNow()
+            .setContent(something)
+            .respond();
 });
 ```
 - With builder:
 ```java
-PrivateCommandBuilder testCommandBuilder = new PrivateCommandBuilder("test")
+ServerCommandBuilder testCommandBuilder = new ServerCommandBuilder("test", "This is a test")
     .arguments(new StringArgument("write something here"))
     .action((sender, raw, args, msg, source) -> {
         String something = args[0].get();
-        source.sendMessage(something);
+        responder.respondNow()
+                .setContent(something)
+                .respond();
     });
 ```
