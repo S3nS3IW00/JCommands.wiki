@@ -12,3 +12,19 @@ If this limitation is specified the command sending depends on that the sender h
 If the command is should not to work in every channels and categories, then that can be limited with this.
 - Category limitation: [`CategoryLimitable#addCategoryLimitation(CategoryLimitation)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/limitation/type/CategoryLimitable.html#addCategoryLimitation(me.s3ns3iw00.jcommands.limitation.type.CategoryLimitation))
 - Channel limitation: [`ChannelLimitable#addChannelLimitation(ChannelLimitation)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/limitation/type/ChannelLimitable.html#addChannelLimitation(me.s3ns3iw00.jcommands.limitation.type.ChannelLimitation))
+
+## Example
+
+Limit the command for the following aspects:
+- Users must have admin role
+```java
+command.addRoleLimitation(RoleLimitation.with(SERVER_ID, true, ADMIN_ROLE));
+```
+- Can use only in the specified category
+```java
+command.addCategoryLimitation(CategoryLimitation.with(SERVER_ID, true, CHANNEL_CATEGORY));
+```
+- Except one channel of the category
+```java
+command.addChannelLimitation(ChannelLimitation.with(SERVER_ID, false, TEXT_CHANNEL));
+```
