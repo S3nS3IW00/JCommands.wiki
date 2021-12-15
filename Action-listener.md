@@ -11,7 +11,7 @@ CommandAction exampleAction = (sender, args, responder) -> {
     // do something
 };
 ```
-2. Different class that implements the [`CommandAction`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandAction.html) interface
+2. Class that implements the [`CommandAction`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandAction.html) interface
 ```java
 public class ExampleAction implements CommandAction {
 
