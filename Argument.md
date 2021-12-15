@@ -16,10 +16,13 @@ Command is like a tree. Every argument is a branch of the tree. Arguments with `
 
 According to Discord's limitations, not every type of argument can hold any type of argument. In JCommands there are 2 types of argument that can hold other arguments:
 <table>
+<thead>
 <tr>
 <th align="center">Argument</th>
 <th align="center">Accepted type of arguments</th>
 </tr>
+</thead>
+<tbody>
 <tr>
 <td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/GroupArgument.html">GroupArgument</a></td>
 <td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ConstantArgument.html">ConstantArgument</a></td>
@@ -28,6 +31,7 @@ According to Discord's limitations, not every type of argument can hold any type
 <td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ConstantArgument.html">ConstantArgument</a></td>
 <td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html">InputArgument</a></td>
 </tr>
+</tbody>
 </table>
 
 ### Example
