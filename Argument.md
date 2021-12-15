@@ -10,7 +10,7 @@ Discord allows you to specify multiple opportunities for one argument. This is u
 
 To add argument to the command: [`Command#addArgument(Argument)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#addArgument(me.s3ns3iw00.jcommands.argument.Argument))
 
-Command is like a tree. Every argument is a branch of the tree. Arguments with `SUB_COMMAND` and `SUB_COMMAND_GROUP` can have more branches (aka arguments), but not every type of arguments. Argument can be added to sub commands with [`SubArgument#addArgument(Argument)`]()
+Command is like a tree. Every argument is a branch of the tree. Arguments with `SUB_COMMAND` and `SUB_COMMAND_GROUP` can have more branches (aka arguments), but not every type of arguments. Argument can be added to sub commands with [`SubArgument#addArgument(Argument)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/SubArgument.html#addArgument(T))
 
 ## Sub arguments
 
