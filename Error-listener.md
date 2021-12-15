@@ -11,7 +11,7 @@ CommandError errorListener = (type, responder) -> {
 };  
 ```
 
-2. Different class
+2. Class
 ```java
 public class ErrorListener implements CommandError {
 
