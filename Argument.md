@@ -14,27 +14,31 @@ Command is like a tree. Every argument is a branch of the tree. Arguments with `
 
 ## Sub arguments
 
-According to Discord's limitations, not every type of argument can hold any type of argument. In JCommands there are 2 type of argument that can hold other arguments:
+According to Discord's limitations, not every type of argument can hold any type of argument. In JCommands there are 2 types of argument that can hold other arguments:
 <table>
 <tr>
-<th>Argument</th>
-<th>Accepted type of arguments</th>
+<th align="center">Argument</th>
+<th align="center">Accepted type of arguments</th>
 </tr>
 <tr>
-<td>GroupArgument</td>
-<td>ConstantArgument</td>
+<td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/GroupArgument.html">GroupArgument</a></td>
+<td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ConstantArgument.html">ConstantArgument</a></td>
 </tr>
 <tr>
-<td>ConstantArgument</td>
-<td>InputArgument</td>
+<td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ConstantArgument.html">ConstantArgument</a></td>
+<td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html">InputArgument</a></td>
 </tr>
 </table>
 
 ### Example
 In the following example there is a command that has two different arguments. In the second argument the user can choose between the two different values.
 ```java
-command.addArguments(new ConstantArgument("which"));
-command.addArguments(new ConstantArgument("this"), new ConstantArgument("that")); // OR new MultipleArgument("this", "that")
+GroupArgument groupArgument = new GroupArgument("which", "Which one do you want?");
+groupArgument.addArgument(new ConstantArgument("this", "This is this"));
+groupArgument.addArgument(new ConstantArgument("that", "This is that"));
+command.addArgument(groupArgument);
 ```
 
 Valid usage of the command with the arguments: `/command which this` and `/command which that`
+
+![Example](https://imgur.com/gLQgsyp.png)
