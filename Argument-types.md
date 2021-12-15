@@ -1,12 +1,28 @@
 There are a lot of useful prewritten argument types that can be used while creating a command. Every argument has a result that can be optained inside the action listener. The result depends on the type that is specified in the argument.
 
-## Simple arguments
-The default argument is the [`ConstantArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ConstantArgument.html)  that expects a string as name and only accepts the value that equals with its name. Another simple argument is the [`MultiArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/MultiArgument.html) that expects a listing of strings as possible names and only accepts the value that equals with one of that names.
+There are two main type of arguments: [`SubArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/SubArgument.html) and [`InputArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html)
 
-These arguments result is a string that is the given input from the user.
+## Sub argument
+Argument that can contains more arguments. Accepts exactly the same input as its name and returns it as String value. The argument is described [here](https://github.com/S3nS3IW00/JCommands/wiki/Argument#sub-arguments) in detail.
 
-## Regex based arguments
-This arguments only accepts values that are valid for its regular expression and its result is a [`Matcher`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Matcher.html) by default.
+## Input argument
+Argument that accepts a specific type of input. The possible types of the input can be found [here](https://docs.javacord.org/api/v/3.3.2/org/javacord/api/interaction/SlashCommandOptionType.html). The return value can be literally anything, but for types that do not supported by default by JCommands require a custom [converter](https://github.com/S3nS3IW00/JCommands/wiki/Converters). The types supported by default can be found [here](https://github.com/S3nS3IW00/JCommands/wiki/Converters#list-of-the-default-converters).
+
+## Combo argument
+It is a special argument. It contains a list of key-value pairs. The argument accepts one of the keys as input and returns the key's value. The value's type can be `STRING` or `INTEGER` from [`SlashCommandOptionType`](https://docs.javacord.org/api/v/3.3.2/org/javacord/api/interaction/SlashCommandOptionType.html).
+
+For example create a combo argument that contains a few color that the user can choose from:
+```java
+ComboArgument comboArgument = new ComboArgument("color", "Pick a color", SlashCommandOptionType.INTEGER);
+comboArgument.addChoice("red", 0);
+comboArgument.addChoice("green", 1);
+comboArgument.addChoice("blue", 2);
+```
+
+![Example](https://imgur.com/5ORWLyE.png)
+
+## Value argument
+An input argument that has a validation layer based on regex. Validator can be set with [`ValueArgument#validate(String)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html#validate(java.lang.String)) with a regex string as parameter. If a validator is set, the result will be the [`Matcher`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Matcher.html) by default, otherwise .
 
 The following table shows all the prewritten arguments and its result that can be found in this resource by default.
 <table>
