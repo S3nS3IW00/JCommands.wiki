@@ -19,16 +19,19 @@ According to Discord's limitations, not every type of argument can hold any type
 <thead>
 <tr>
 <th align="center">Argument</th>
+<th align="center">Description</th>
 <th align="center">Accepted type of arguments</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/GroupArgument.html">GroupArgument</a></td>
+<td align="center">Used to group sub arguments,<br>since sub arguments cannot be nested.</td>
 <td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ConstantArgument.html">ConstantArgument</a></td>
 </tr>
 <tr>
 <td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ConstantArgument.html">ConstantArgument</a></td>
+<td align="center">Only these can contain arguments<br>that accepts some type of user input</td>
 <td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html">InputArgument</a></td>
 </tr>
 </tbody>
