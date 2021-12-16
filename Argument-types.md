@@ -8,8 +8,13 @@ Argument that can contains more arguments. Accepts exactly the same input as its
 ## Input argument
 Argument that accepts a specific type of input. The possible types of the input can be found [here](https://docs.javacord.org/api/v/3.3.2/org/javacord/api/interaction/SlashCommandOptionType.html). The return value can be literally anything, but for types that do not supported by default by JCommands require a custom [converter](https://github.com/S3nS3IW00/JCommands/wiki/Converters). The types supported by default can be found [here](https://github.com/S3nS3IW00/JCommands/wiki/Converters#list-of-the-default-converters).
 
-## Combo argument
-It is a special argument. It contains a list of key-value pairs. The argument accepts one of the keys as input and returns the key's value. The value's type can be `STRING` or `INTEGER` from [`SlashCommandOptionType`](https://docs.javacord.org/api/v/3.3.2/org/javacord/api/interaction/SlashCommandOptionType.html).
+Input argument can be marked as optional with [`InputArgument#setOptional`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html#setOptional()) method when it is the last argument of its parent argument or command.
+> Arguments array in action listener contains null at the index of optional argument (logically the last index of the array).
+
+There are two main type of input arguments: [`ComboArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ComboArgument.html) and [`ValueArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html)
+
+### Combo argument
+It contains a list of key-value pairs. The argument accepts one of the value as input and returns it. The value's type can be only `STRING` or `INTEGER` from [`SlashCommandOptionType`](https://docs.javacord.org/api/v/3.3.2/org/javacord/api/interaction/SlashCommandOptionType.html).
 
 For example create a combo argument that contains a few color that the user can choose from:
 ```java
@@ -21,10 +26,10 @@ comboArgument.addChoice("blue", 2);
 
 ![Example](https://imgur.com/5ORWLyE.png)
 
-## Value argument
-An input argument that has a validation layer based on regex. Validator can be set with [`ValueArgument#validate(String)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html#validate(java.lang.String)) with a regex string as parameter. If a validator is set, the result will be the [`Matcher`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Matcher.html) if the result type is default, otherwise it will be converted into the given type.
+### Value argument
+An input argument that has a validation layer based on regex. Validator can be set with [`ValueArgument#validate(String)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html#validate(java.lang.String)) with a regex string as parameter. If a validator is set, the result will be the [`Matcher`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Matcher.html) when the result type is default, otherwise it will be converted into the requested type.
 
-The following table shows all the prewritten arguments and its result that can be found in this resource by default.
+The following table shows all the pre-written arguments and its result that can be found in this resource by default.
 <table>
     <thead>
         <tr>
@@ -36,7 +41,7 @@ The following table shows all the prewritten arguments and its result that can b
     <tbody>
         <tr>
             <th align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/StringArgument.html">StringArgument</a></th>
-            <td align="center">Anything</td>
+            <td align="center">Anything<br>The maximum length can be specified with <a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/StringArgument.html#setMaxLength(int)">setMaxLength(int)</a></td>
             <td align="center">The exact value as string</td>
         </tr>
         <tr>
@@ -58,6 +63,11 @@ The following table shows all the prewritten arguments and its result that can b
             <th align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ChannelArgument.html">ChannelArgument</a></th>
             <td align="center">A channel mention</td>
             <td align="center">The mentioned <a href="https://docs.javacord.org/api/v/3.1.1/org/javacord/api/entity/channel/ServerChannel.html">ServerChannel</a></td>
+        </tr>
+        <tr>
+            <th align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/RoleArgument.html">RoleArgument</a></th>
+            <td align="center">A role mention</td>
+            <td align="center">The mentioned <a href="https://docs.javacord.org/api/v/3.3.2/org/javacord/api/entity/permission/Role.html">Role</a></td>
         </tr>
     </tbody>
 </table>
