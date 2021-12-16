@@ -1,4 +1,4 @@
-The command need to be registered otherwise the handler will not know that this command is exist. You can do it by many ways:
+The command needs to be registered otherwise the handler won't know that this command is exist. You can do it by many ways:
 
 - Registering command: [`CommandHandler#registerCommand(Command, Server...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandHandler.html#registerCommand(me.s3ns3iw00.jcommands.Command,org.javacord.api.entity.server.Server...))
 - Registering command by builder: [`CommandHandler#registerCommand(CommandBuilder, Server...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandHandler.html#registerCommand(me.s3ns3iw00.jcommands.builder.CommandBuilder,org.javacord.api.entity.server.Server...))
