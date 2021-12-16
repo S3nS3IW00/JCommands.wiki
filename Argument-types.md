@@ -1,4 +1,4 @@
-There are a lot of useful prewritten argument types that can be used while creating a command. Every argument has a result that can be optained inside the action listener. The result depends on the type that is specified in the argument.
+There are a lot of useful pre-written argument types that can be used while creating a command. Every argument has a result that can be optained inside the action listener. The result depends on the type that is specified in the argument.
 
 There are two main type of arguments: [`SubArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/SubArgument.html) and [`InputArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html)
 
@@ -22,7 +22,7 @@ comboArgument.addChoice("blue", 2);
 ![Example](https://imgur.com/5ORWLyE.png)
 
 ## Value argument
-An input argument that has a validation layer based on regex. Validator can be set with [`ValueArgument#validate(String)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html#validate(java.lang.String)) with a regex string as parameter. If a validator is set, the result will be the [`Matcher`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Matcher.html) by default, otherwise .
+An input argument that has a validation layer based on regex. Validator can be set with [`ValueArgument#validate(String)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html#validate(java.lang.String)) with a regex string as parameter. If a validator is set, the result will be the [`Matcher`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Matcher.html) if the result type is default, otherwise it will be converted into the given type.
 
 The following table shows all the prewritten arguments and its result that can be found in this resource by default.
 <table>
