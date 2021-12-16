@@ -8,7 +8,8 @@ Command usage can be limited directly for users.
 If this limitation is specified the command sending depends on that the sender has the role or not.
 - Usage: [`RoleLimitable#addRoleLimitation(RoleLimitation)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/limitation/type/RoleLimitable.html#addRoleLimitation(me.s3ns3iw00.jcommands.limitation.type.RoleLimitation))
 
-> User and role limitations are built-in so they do not report an error in error listener anymore. If a user does not permitted to use the command, Discord simply disables it.
+> User and role limitations can disable the command in private. When any of these limitations' `permit` property is set to `true`, it will disable the command in private. Otherwise if that property is set to `false`, the command will work in private but the limitation won't affect anyone. (It's a little bit weird, but Discord will rework the permission system ASAP)
+> These limitations are built-in so they do not report an error in error listener anymore. If a user does not permitted to use the command, Discord simply disables it.
 > ![Example](https://imgur.com/iHNG6v0.png)
 
 ### Channel and category limitation
