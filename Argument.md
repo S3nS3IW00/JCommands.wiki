@@ -26,7 +26,7 @@ According to Discord's limitations, not every type of argument can hold any type
 <tbody>
 <tr>
 <td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/GroupArgument.html">GroupArgument</a></td>
-<td align="center">Used to group sub arguments,<br>since sub arguments cannot be nested.</td>
+<td align="center">Used to group SUB_COMMAND arguments,<br>since SUB_COMMAND arguments cannot be nested.</td>
 <td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ConstantArgument.html">ConstantArgument</a></td>
 </tr>
 <tr>
