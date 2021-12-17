@@ -8,7 +8,7 @@ Argument that can contains more arguments. Accepts exactly the same input as its
 ## Input argument
 Argument that accepts a specific type of input. The possible types of the input can be found [here](https://docs.javacord.org/api/v/3.3.2/org/javacord/api/interaction/SlashCommandOptionType.html). The return value can be literally anything, but for types that do not supported by default by JCommands require a custom [converter](https://github.com/S3nS3IW00/JCommands/wiki/Converters). The types supported by default can be found [here](https://github.com/S3nS3IW00/JCommands/wiki/Converters#list-of-the-default-converters).
 
-Input argument can be marked as optional with [`InputArgument#setOptional`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html#setOptional()) method when it is the last argument of its parent argument or command.
+Input argument can be marked as optional with [`InputArgument#setOptional()`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html#setOptional()) method when it is the last argument of its parent argumen.
 > Arguments array in action listener contains null at the index of optional argument (logically the last index of the array).
 
 There are two main type of input arguments: [`ComboArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ComboArgument.html) and [`ValueArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html)
