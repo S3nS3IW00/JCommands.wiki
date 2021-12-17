@@ -47,6 +47,7 @@ public class PersonConverter implements ArgumentResultConverter {
 }
 ```
 ### 3. Create argument
+Its a little bit weird to create arguments like this, but argument concatenation coming soon.
 ```java
 public class PersonArgument extends ValueArgument {
 
