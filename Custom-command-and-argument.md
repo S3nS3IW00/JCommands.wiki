@@ -1,4 +1,4 @@
-In the following example we will creating a custom command with a custom argument that will be converted to a custom type with a custom converter.
+In the following example we will create a custom command with a custom argument that will be converted to a custom type with a custom converter.
 
 ## Creating step by step
 We will have a command with `person` name and its argument will expect some personal data like name and age, and its result will be a `Person` class that contains these data.
