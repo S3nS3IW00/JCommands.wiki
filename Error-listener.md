@@ -6,14 +6,14 @@ Error listener allows you to create custom functions for every error type that c
 ### Creating error listener
 1. Lambda expression
 ```java  
-CommandError errorListener = (type, responder) -> {  
+CommandErrorListener errorListener = (type, responder) -> {  
     // do something
 };  
 ```
 
 2. Class
 ```java
-public class ErrorListener implements CommandError {
+public class ErrorListener implements CommandErrorListener {
 
     @Override
     public void onError(CommandErrorType type, CommandResponder responder) {
@@ -23,4 +23,4 @@ public class ErrorListener implements CommandError {
 ```
 
 ### Registering error listener
-You just need to call [`CommandHandler#setOnError(CommandError)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandHandler.html#setOnError-me.s3ns3iw00.jcommands.CommandError-) method with a listener as parameter.
+You just need to call [`CommandHandler#setOnError(CommandErrorListener)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandHandler.html#setOnError(me.s3ns3iw00.jcommands.listener.CommandErrorListener)) method with a listener as parameter.
