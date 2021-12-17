@@ -9,7 +9,7 @@ The validator can be set with [`ValueArgument#validate(String)`](https://s3ns3iw
 
 For example create an argument that only accepts a string that is a fraction and its result will be a double:
 ```java
-ValueArgument doubleArgument = new ValueArgument("double", "A double", Double.class);
+ValueArgument doubleArgument = new ValueArgument("double", "A double", SlashCommandOptionType.STRING, Double.class);
 doubleArgument.validate("^[0-9]+(\.[0-9]+)?$");
 ```
 If we want to get the result, we can do it by the following way inside the action listener:
