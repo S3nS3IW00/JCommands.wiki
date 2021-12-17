@@ -7,8 +7,8 @@ Our command will be a [`PrivateCommand`](https://s3ns3iw00.github.io/JCommands/j
 ```java
 public class Person {
 
-    private String firstName, lastName, dateOfBirth;
-    private int age;
+    private final String firstName, lastName, dateOfBirth;
+    private final int age;
 
     public Person(String firstName, String lastName, int age, String dateOfBirth) {
         this.firstName = firstName;
@@ -39,47 +39,51 @@ public class Person {
 public class PersonConverter implements ArgumentResultConverter {
 
     @Override
-    public Object convertTo(String value) {
+    public Object convertTo(Object value) {
         // value's format = firstname,lastname,age,dateofbirth
-        String[] split = value.split(",");
+        String[] split = String.valueOf(value).split(",");
         return new Person(split[0], split[1], Integer.parseInt(split[2]), split[3]);
     }
 }
 ```
 ### 3. Create argument
 ```java
-public class PersonArgument extends RegexArgument {
+public class PersonArgument extends ValueArgument {
 
-    public PersonArgument(String name) {
+    public PersonArgument(String name, String description) {
         // format: firstname,lastname,age,dateofbirth
-        super(name, "([A-Z][a-z]{1,16}),([A-Z][a-z]{1,16}),([0-9]|[1-9][0-9]),(\\d\\d\\d\\d-\\d\\d-\\d\\d)", Person.class);
+        super(name, description, SlashCommandOptionType.STRING, Person.class);
+        validate("([A-Z][a-z]{1,16}),([A-Z][a-z]{1,16}),([0-9]|[1-9][0-9]),(\\d\\d\\d\\d-\\d\\d-\\d\\d)");
     }
 
 }
 ```
 ### 4. Create command with action listener
 ```java
-public class PersonCommand extends PrivateCommand implements CommandAction {
+public class PersonCommand extends ServerCommand implements CommandActionListener {
 
     public PersonCommand() {
-        super("person"); // Default constructor with the command's name as parameter
-        addArguments(new PersonArgument("firstname,lastname,age,dateofbirth(YYYY-MM-DD)"));
+        super("person", "Represents a person"); // Default constructor with the command's name and description as parameter
+        addArgument(new PersonArgument("data", "firstname,lastname,age,dateofbirth(YYYY-MM-DD)"));
         setAction(this); // Set this class itself as action listener
     }
 
     @Override
-    public void onCommand(User sender, String[] raw, ArgumentResult[] args, Message msg, Messageable source) {
+    public void onCommand(User sender, ArgumentResult[] args, CommandResponder responder) {
         Person person = args[0].get();
 
         // Send back something that proves that this is working well
-        source.sendMessage("Firstname: " + person.getFirstName() + "\nLastname: " + person.getLastName() + "\nAge: " + person.getAge() + "\nDate of birth: " + person.getDateOfBirth());
+        responder.respondNow()
+                .setContent("Firstname: " + person.getFirstName() + "\nLastname: " + person.getLastName() + "\nAge: " + person.getAge() + "\nDate of birth: " + person.getDateOfBirth())
+                .respond();
     }
 }
 ```
 ### 5. Register the converter and the command
 ```java
 CommandHandler.registerArgumentConverter(Person.class, new PersonConverter());
-CommandHandler.registerPrivateCommand(new PersonCommand());
+CommandHandler.registerCommand(new PersonCommand());
 ```
 ### 6. Ready to go! Testing
-![Person command in action](https://imgur.com/xOUQ1Jo.png)
+![Person command in action](https://imgur.com/sKjnzA2.png)
+![Person command in action](https://imgur.com/undefined.png)
