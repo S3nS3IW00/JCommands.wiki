@@ -7,7 +7,7 @@ For this you need to know how to use regular expression. The [`ValueArgument`](h
 
 The validator can be set with [`ValueArgument#validate(String)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html#validate(java.lang.String)) for the argument with the regex string as parameter.
 
-For example create an argument that only accepts a double and its result will be a double:
+For example create an argument that only accepts a string that is a fraction and its result will be a double:
 ```java
 ValueArgument doubleArgument = new ValueArgument("double", "A double", Double.class);
 doubleArgument.validate("^[0-9]+(\.[0-9]+)?$");
