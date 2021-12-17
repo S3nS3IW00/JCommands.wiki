@@ -85,5 +85,4 @@ CommandHandler.registerArgumentConverter(Person.class, new PersonConverter());
 CommandHandler.registerCommand(new PersonCommand());
 ```
 ### 6. Ready to go! Testing
-![Person command in action](https://imgur.com/sKjnzA2.png)
-![Person command in action](https://imgur.com/undefined.png)
+![Person command in action](https://imgur.com/9nGqhHt.png)
