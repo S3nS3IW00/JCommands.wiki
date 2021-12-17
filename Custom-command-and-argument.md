@@ -1,7 +1,7 @@
 In the following example we will creating a custom command with a custom argument that will be converted to a custom type with a custom converter.
 
 ## Creating step by step
-Our command will be a [`PrivateCommand`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/type/PrivateCommand.html) and its argument will expect some personal data like name and age, and its result will be a `Person` that contains these data.
+We will have a command with `person` name and its argument will expect some personal data like name and age, and its result will be a `Person` class that contains these data.
 
 ### 1. Create the result class
 ```java
