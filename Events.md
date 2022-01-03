@@ -1,0 +1,1 @@
+There are different type of events to be able to listen and respond to user actions. Events can triggered because of an error, or just for a valid command usage. Some event belongs to command, some other to arguments, but there are a few of them that can be attached to a [limitation](https://github.com/S3nS3IW00/JCommands/wiki/Command-limitations).
