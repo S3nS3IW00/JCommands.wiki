@@ -1,6 +1,7 @@
 # [Command](https://github.com/S3nS3IW00/JCommands/wiki/Command)
 - [Creating](https://github.com/S3nS3IW00/JCommands/wiki/Creating-command)
 - [Limitations](https://github.com/S3nS3IW00/JCommands/wiki/Command-limitations)
+- [Responding](https://github.com/S3nS3IW00/JCommands/wiki/Command-responder)
 - [Events](https://github.com/S3nS3IW00/JCommands/wiki/Events)
   - [CommandActionEvent](https://github.com/S3nS3IW00/JCommands/wiki/CommandActionEvent)
   - [ArgumentMismatchEvent](https://github.com/S3nS3IW00/JCommands/wiki/ArgumentMismatchEvent)
