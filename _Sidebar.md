@@ -15,4 +15,5 @@
 - [Creating custom](https://github.com/S3nS3IW00/JCommands/wiki/Creating-custom-argument)
 - [Concatenation](https://github.com/S3nS3IW00/JCommands/wiki/Concatenation)
 ---
-- [Example](https://github.com/S3nS3IW00/JCommands/wiki/Example)
+- [Example 1](https://github.com/S3nS3IW00/JCommands/wiki/Example-1)
+- [Example 2](https://github.com/S3nS3IW00/JCommands/wiki/Example-2)
