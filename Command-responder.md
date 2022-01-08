@@ -1,0 +1,32 @@
+A class that takes out the necessary methods from Javacord's implementation to be able to send a response to the command. An instance of this can be found in every event.
+
+## Responding
+There are two types of responses:
+- immediately response
+- late response
+
+### Immediately response
+This can be used when the response does not take more than `3 seconds`. So basically for responding to errors this could be a good choice.
+
+Responding immediately:
+```java
+event.getResponder().respondNow()
+    .setContent("This is a response")
+    .respond();
+```
+
+### Late response
+This must be used when the response takes more then `3 seconds`. It is a good practice to use that when the response depends on a proccess. In this case the response has to be sent within `15 minutes`, otherwise response to the command cannot be sent.
+
+To be able to respond lately, it has to be indicated within `3 seconds` that this response takes more time to proceed. After the process a follow-up message has to be sent that will be the actual response. This can be done by the following way:
+```java
+event.getResponder().respondLater().thenAccept(updater -> {
+    updater.setContent("The response takes more time to proceed.").update();
+
+    // do the process that does not take more time than 15 minutes
+
+    event.getResponder().followUp()
+      .setContent("This is the actual response.")
+      .send();
+});
+```
