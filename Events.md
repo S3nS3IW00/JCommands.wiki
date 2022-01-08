@@ -12,10 +12,10 @@ Every event has its own listener that gets triggered with an instance of the eve
 - [`CommandActionEvent`](https://github.com/S3nS3IW00/JCommands/wiki/CommandActionEvent) - triggered on a valid command usage
 
 ### Argument events
-- [`ArgumentMismatchEvent`]() - triggered when an argument hasn't specified correctly
+- [`ArgumentMismatchEvent`](https://github.com/S3nS3IW00/JCommands/wiki/ArgumentMismatchEvent) - triggered when an argument hasn't specified correctly
 
 ### Limitation events
 - [`CategoryLimitable`](https://github.com/S3nS3IW00/JCommands/wiki/Command-limitations#channel-and-category-limitation)
-  - [`BadCategoryEvent`]() - triggered when the command has been used in a category where it is not allowed
+  - [`BadCategoryEvent`](https://github.com/S3nS3IW00/JCommands/wiki/BadCategoryEvent) - triggered when the command has been used in a category where it is not allowed
 - [`ChannelLimitable`](https://github.com/S3nS3IW00/JCommands/wiki/Command-limitations#channel-and-category-limitation)
-  - [`BadChannelEvent`]() - triggered when the command has been used in a channel where it is not allowed
+  - [`BadChannelEvent`](https://github.com/S3nS3IW00/JCommands/wiki/BadChannelEvent) - triggered when the command has been used in a channel where it is not allowed
