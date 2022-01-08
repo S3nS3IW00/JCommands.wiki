@@ -23,7 +23,7 @@ String concatenated = event.getArguments()[0].get();
 ## Type concatenator
 Concatenates the values into a specified type. It uses reflection to create an instance of the type by calling its constructor that matches the parameters' count, order and type. It takes a `Class<?>` as parameter that is the class of the type the values has to be concatenated to.
 
-Adding concatenator to command:
+Adding concatenator to command (the parameter's order matters, it has to match with one of the constructor in that class!):
 ```java
 // This returns an instance of the Command class with the name and description specified in the arguments
 command.addConcatenator(new TypeConcatenator(Command.class), stringNameArgument, stringDescArgument);
