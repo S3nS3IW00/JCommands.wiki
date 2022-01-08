@@ -14,3 +14,5 @@
 - [Converters](https://github.com/S3nS3IW00/JCommands/wiki/Converters)
 - [Creating custom](https://github.com/S3nS3IW00/JCommands/wiki/Creating-custom-argument)
 - [Concatenation](https://github.com/S3nS3IW00/JCommands/wiki/Concatenation)
+---
+- [Example](https://github.com/S3nS3IW00/JCommands/tree/master/src/test/java/me/s3ns3iw00/jcommands/person)
