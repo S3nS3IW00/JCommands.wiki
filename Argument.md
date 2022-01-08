@@ -1,4 +1,4 @@
-Discord allows you to specify multiple opportunities for one argument. This is useful when the command has multiple functionality. Multiple arguments can be specified for each index that the user can choose from.
+Discord allows you to specify multiple opportunities for one argument. This is useful when the command has multiple functionality.
 
 To add argument to the command: [`Command#addArgument(Argument)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#addArgument(me.s3ns3iw00.jcommands.argument.Argument))
 
