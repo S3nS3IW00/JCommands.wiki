@@ -12,7 +12,7 @@ According to Discord's limitations, not every type of argument can hold any type
 <tr>
 <th align="center">Argument</th>
 <th align="center">Description</th>
-<th align="center">Accepted type of arguments</th>
+<th align="center">Accepted type of argument</th>
 </tr>
 </thead>
 <tbody>
