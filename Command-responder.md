@@ -16,7 +16,7 @@ event.getResponder().respondNow()
 ```
 
 ### Late response
-This must be used when the response takes more then `3 seconds`. It is a good practice to use this when the response depends on a proccess. In this case the response has to be sent within `15 minutes`, otherwise response to the command cannot be sent.
+This must be used when the response takes more then `3 seconds`. It is a good practice to use this when the response depends on a proccess. In this case the - actual - response has to be sent within `15 minutes`, otherwise response to the command cannot be sent.
 
 To be able to respond lately, it has to be indicated within `3 seconds` that this response takes more time to proceed. After the process a follow-up message has to be sent that will be the actual response. This can be done by the following way:
 ```java
