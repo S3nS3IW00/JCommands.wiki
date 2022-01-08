@@ -3,10 +3,10 @@ Builders chain all the methods together, so you can create the command as one st
 - Without it:
 ```java
 ServerCommand testCommand = new ServerCommand("test", "This is a test");
-testCommand.addArguments(new StringArgument("text", "write something here"));
-testCommand.setAction((sender, args, responder) -> {
-    String something = args[0].get();
-    responder.respondNow()
+testCommand.addArgument(new StringArgument("text", "write something here"));
+testCommand.setOnAction(event -> {
+    String something = event.getArguments()[0].get();
+    event.getResponder().respondNow()
             .setContent(something)
             .respond();
 });
@@ -15,9 +15,9 @@ testCommand.setAction((sender, args, responder) -> {
 ```java
 ServerCommandBuilder testCommandBuilder = new ServerCommandBuilder("test", "This is a test")
     .arguments(new StringArgument("text", "write something here"))
-    .action((sender, raw, args, msg, source) -> {
-        String something = args[0].get();
-        responder.respondNow()
+    .onAction(event -> {
+        String something = event.getArguments()[0].get();
+        event.getResponder().respondNow()
                 .setContent(something)
                 .respond();
     });
