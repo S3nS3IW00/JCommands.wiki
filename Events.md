@@ -5,8 +5,11 @@ Every event is a [`CommandEvent`](https://s3ns3iw00.github.io/JCommands/javadoc/
 - the sender who has sent the command and
 - the [responder]() to be able to respond to the event
 
+## Events
+Every event has its own listener that gets triggered with an instance of the event that contains the information of the current case.
+
 ### Command events
-- [`CommandActionEvent`]() - triggered on a valid command usage
+- [`CommandActionEvent`](https://github.com/S3nS3IW00/JCommands/wiki/CommandActionEvent) - triggered on a valid command usage
 
 ### Argument events
 - [`ArgumentMismatchEvent`]() - triggered when an argument hasn't specified correctly
