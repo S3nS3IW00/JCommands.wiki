@@ -3,7 +3,7 @@ This example shows you how to work with concatenators and why they are useful. I
 ## Code
 ```java
 // Create the command and arguments without any limitation for now
-ApplicationCommand dateCommand = new ApplicationCommand("date", "Constructs a date");
+ServerCommand dateCommand = new ServerCommand("date", "Constructs a date");
 NumberArgument yearArgument = new NumberArgument("year", "Year of the date");
 NumberArgument monthArgument = new NumberArgument("month", "Month of the date");
 NumberArgument dayArgument = new NumberArgument("day", "Day of the date");
