@@ -1,6 +1,6 @@
 Discord allows you to specify multiple opportunities for one argument. This is useful when the command has multiple functionality.
 
-To add argument to the command: [`Command#addArgument(Argument)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#addArgument(me.s3ns3iw00.jcommands.argument.Argument))
+To add argument to the command: [`Command#addArgument(Argument...)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#addArgument(me.s3ns3iw00.jcommands.argument.Argument...))
 
 Command is like a tree, that means every argument is a branch of the tree. Arguments with `SUB_COMMAND` or `SUB_COMMAND_GROUP` type can have more branches (aka arguments), but not every type of arguments. Argument can be added to sub commands with [`SubArgument#addArgument(Argument)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/SubArgument.html#addArgument(T))
 
