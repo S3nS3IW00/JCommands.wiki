@@ -5,3 +5,5 @@ To run the example, copy the code inside [this](https://github.com/S3nS3IW00/JCo
 CommandHandler.registerArgumentConverter(Date.class, new DateConverter());
 CommandHandler.registerCommand(new PersonCommand(), YOUR_SERVER);
 ```
+
+![example](https://imgur.com/Q1HAWoX.png)
