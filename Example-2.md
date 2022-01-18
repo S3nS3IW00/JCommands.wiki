@@ -29,7 +29,7 @@ dateCommand.setOnAction(event -> {
             .respond();
 });
 
-CommandHandler.registerCommand(dateCommand, server);## 
+CommandHandler.registerCommand(dateCommand, server);
 ```
 
 ## Test
