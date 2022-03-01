@@ -105,5 +105,5 @@ ConditionalAutocomplete conditionalAutocomplete = new ConditionalAutocomplete(st
 
     return null;
 });
-numArg.addAutocomplete(numAutocomplete);
+numArg.addAutocomplete(conditionalAutocomplete);
 ```
