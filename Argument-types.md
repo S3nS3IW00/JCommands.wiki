@@ -5,16 +5,8 @@ There are two main type of arguments: [`SubArgument`](https://s3ns3iw00.github.i
 ## Sub argument
 Argument that can contains more arguments. Accepts exactly the same input as its name and returns it as String value. The argument is described [here](https://github.com/S3nS3IW00/JCommands/wiki/Argument#sub-arguments) in detail.
 
-## Input argument
-Argument that accepts a specific type of input. The possible types of the input can be found [here](https://docs.javacord.org/api/v/3.3.2/org/javacord/api/interaction/SlashCommandOptionType.html). The return value can be literally anything, but for types that do not supported by default by JCommands require a custom [converter](https://github.com/S3nS3IW00/JCommands/wiki/Converters). The types supported by default can be found [here](https://github.com/S3nS3IW00/JCommands/wiki/Converters#list-of-the-default-converters).
-
-Input argument can be marked as optional with [`InputArgument#setOptional()`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html#setOptional()) method. Optional arguments must be the last in the list of arguments, so non-optional argument cannot be added after an optional argument.
-> Arguments array in action listener does not contain the optional argument that has not been specified.
-
-There are two main type of input arguments: [`ComboArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ComboArgument.html) and [`ValueArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html)
-
-### Combo argument
-It contains a list of key-value pairs. The argument accepts one of the value as input and returns it. The value's type can be only `STRING` or `INTEGER` from [`SlashCommandOptionType`](https://docs.javacord.org/api/v/3.3.2/org/javacord/api/interaction/SlashCommandOptionType.html).
+## Combo argument
+It contains a list of key-value pairs. The argument accepts one of the value as input and returns it. The value's type can be only `STRING` or `INTEGER` from [`SlashCommandOptionType`](https://docs.javacord.org/api/v/3.4.0/org/javacord/api/interaction/SlashCommandOptionType.html).
 
 For example create a combo argument that contains a few color that the user can choose from:
 ```java
@@ -25,6 +17,14 @@ comboArgument.addChoice("blue", 2);
 ```
 
 ![Example](https://imgur.com/5ORWLyE.png)
+
+## Input argument
+Argument that accepts a specific type of input. The possible types of the input can be found [here](https://docs.javacord.org/api/v/3.4.0/org/javacord/api/interaction/SlashCommandOptionType.html). The return value can be literally anything, but for types that do not supported by default by JCommands require a custom [converter](https://github.com/S3nS3IW00/JCommands/wiki/Converters). The types supported by default can be found [here](https://github.com/S3nS3IW00/JCommands/wiki/Converters#list-of-the-default-converters).
+
+Input argument can be marked as optional with [`InputArgument#setOptional()`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html#setOptional()) method. Optional arguments must be the last in the list of arguments, so non-optional argument cannot be added after an optional argument.
+> Arguments array in action listener does not contain the optional argument that has not been specified.
+
+There are one main type of input arguments: [`ValueArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html)
 
 ### Value argument
 An input argument that has a validation layer based on regex. Validator can be set with [`ValueArgument#validate(String)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html#validate(java.lang.String)) with a regex string as parameter. If a validator is set, the result will be the [`Matcher`](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Matcher.html) when the result type is default, otherwise it will be converted into the requested type.
