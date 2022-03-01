@@ -65,3 +65,45 @@ For that [`Autocompletable#addAutocomplete(Autocomplete)`](https://s3ns3iw00.git
 ```java
 autocompletable.addAutocomplete(autocomplete);
 ```
+
+## Example
+Create two different autocomplete. In the first autocomplete the user can search for values. The second autocomplete's choices depends on the value of the first ones.
+```java
+StringArgument textArg = new StringArgument("text", "Start typing");
+SearchAutocomplete searchAutocomplete = new SearchAutocomplete(SearchAutocomplete.SearchType.CONTAINS, Arrays.asList(
+        "skate loose apple weigh marsh blank tempt level penny feast brand tiger dairy noble party grant theme begin muggy flush swipe world lobby tooth novel thigh adult brink creed touch enfix wreck shame ankle hobby brush slant ample truck arrow burst elbow enemy drink whole petty issue swing mayor irony"
+                .split(" ")
+))
+        .ignoreCase();
+textArg.addAutocomplete(searchAutocomplete);
+
+NumberArgument numArg = new NumberArgument("num", "Just a number");
+ConditionalAutocomplete conditionalAutocomplete = new ConditionalAutocomplete(state -> {
+    /* Get the textArg's value that is an autocompleted StringArgument /*
+    String textArgValue = (String) state.getArgumentValues().get(textArg);
+
+    /* The user can specify this firstly, therefore it can be null */
+    if (textArgValue != null) {
+        if (textArgValue.startsWith("a")) {
+            return Arrays.asList(
+                    new Choice("1", 1),
+                    new Choice("2", 2),
+                    new Choice("3", 3),
+                    new Choice("4", 4),
+                    new Choice("5", 5)
+            );
+        } else if (textArgValue.contains("a")) {
+            return Arrays.asList(
+                    new Choice("6", 6),
+                    new Choice("7", 7),
+                    new Choice("8", 8),
+                    new Choice("9", 9),
+                    new Choice("10", 10)
+            );
+        }
+    }
+
+    return null;
+});
+numArg.addAutocomplete(numAutocomplete);
+```
