@@ -1,9 +1,9 @@
 An argument's value can be compeleted automatically by suggesting values based on several aspects. Discord limits the autocomplete to option types. Currently only options with `STRING` or `LONG` type can be completed automatically.
 
-A suggestion is an instance of [`Choice`]() that contains a key and a value. The key is what the user sees, and the value is behind the key what the user chooses. The [`Choice`]()'s value's type must be the same as the option's. The list of suggestion can be null.
+A suggestion is an instance of [`Choice`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/util/Choice.html) that contains a key and a value. The key is what the user sees, and the value is behind the key what the user chooses. The [`Choice`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/util/Choice.html)'s value's type must be the same as the option's. The list of suggestion can be null.
 
 ## Regular autocomplete
-Serves static data. Expects a list of [`Choice`]() as parameter and returns it.
+Serves static data. Expects a list of [`Choice`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/util/Choice.html) as parameter and returns it.
 
 Usage:
 ```java
@@ -47,10 +47,10 @@ Expects a datasource and searches for values in it based on the user input and t
   - `LESS_THAN`: Searches for numbers that less than the user input
 
 Settings:
-- [`ignoreCase()`](): Ignores the case when searching for strings (This only can be used with `STRING` option types)
-- [`limit(int)`](): limits the displayed number of result
-- [`minCharToSearch`](): Sets the minimum number of characters that the input's lenght has to be
-- [`sort(SortType)`](): Sorts the result by the type (`ASCENDING` or `DESCENDING`)
+- [`ignoreCase()`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/type/SearchAutocomplete.html#ignoreCase()): Ignores the case when searching for strings (This only can be used with `STRING` option types)
+- [`limit(int)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/type/SearchAutocomplete.html#limit(int)): limits the displayed number of result
+- [`minCharToSearch`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/type/SearchAutocomplete.html#minCharToSearch(int)): Sets the minimum number of characters that the input's lenght has to be
+- [`sort(SortType)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/type/SearchAutocomplete.html#sort(me.s3ns3iw00.jcommands.argument.autocomplete.type.SearchAutocomplete.SortType)): Sorts the result by the type (`ASCENDING` or `DESCENDING`)
 
 Usage:
 ```java
@@ -61,7 +61,7 @@ SearchAutocomplete autocomplete = new SearchAutocomplete(SearchAutocomplete.Sear
 ```
 
 ## Adding to autocomplete to argument
-For that [`Autocompletable#addAutocomplete(Autocomplete)`]() method have to be used with an [`Autocomplete`]() as parameter:
+For that [`Autocompletable#addAutocomplete(Autocomplete)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/ability/Autocompletable.html#addAutocomplete(me.s3ns3iw00.jcommands.argument.autocomplete.Autocomplete)) method have to be used with an [`Autocomplete`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/Autocomplete.html) as parameter:
 ```java
 autocompletable.addAutocomplete(autocomplete);
 ```
