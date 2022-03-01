@@ -14,6 +14,7 @@
 - [Converters](https://github.com/S3nS3IW00/JCommands/wiki/Converters)
 - [Creating custom](https://github.com/S3nS3IW00/JCommands/wiki/Creating-custom-argument)
 - [Concatenation](https://github.com/S3nS3IW00/JCommands/wiki/Concatenation)
+- [Autocomplete](https://github.com/S3nS3IW00/JCommands/wiki/Autocomplete)
 ---
 - [Example 1](https://github.com/S3nS3IW00/JCommands/wiki/Example-1)
 - [Example 2](https://github.com/S3nS3IW00/JCommands/wiki/Example-2)
