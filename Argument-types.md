@@ -10,7 +10,7 @@ It contains a list of key-value pairs. The argument accepts one of the value as 
 
 For example create a combo argument that contains a few color that the user can choose from:
 ```java
-ComboArgument comboArgument = new ComboArgument("color", "Pick a color", SlashCommandOptionType.INTEGER);
+ComboArgument comboArgument = new ComboArgument("color", "Pick a color", SlashCommandOptionType.LONG);
 comboArgument.addChoice("red", 0);
 comboArgument.addChoice("green", 1);
 comboArgument.addChoice("blue", 2);
