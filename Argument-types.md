@@ -6,7 +6,7 @@ There are two main type of arguments: [`SubArgument`](https://s3ns3iw00.github.i
 Argument that can contains more arguments. Accepts exactly the same input as its name and returns it as String value. The argument is described [here](https://github.com/S3nS3IW00/JCommands/wiki/Argument#sub-arguments) in detail.
 
 ## Combo argument
-It contains a list of key-value pairs. The argument accepts one of the value as input and returns it. The value's type can be only `STRING` or `INTEGER` from [`SlashCommandOptionType`](https://docs.javacord.org/api/v/3.4.0/org/javacord/api/interaction/SlashCommandOptionType.html).
+It contains a list of key-value pairs. The argument accepts one of the value as input and returns it. The value's type can be only `STRING` or `LONG` from [`SlashCommandOptionType`](https://docs.javacord.org/api/v/3.4.0/org/javacord/api/interaction/SlashCommandOptionType.html).
 
 For example create a combo argument that contains a few color that the user can choose from:
 ```java
