@@ -79,7 +79,7 @@ textArg.addAutocomplete(searchAutocomplete);
 
 NumberArgument numArg = new NumberArgument("num", "Just a number");
 ConditionalAutocomplete conditionalAutocomplete = new ConditionalAutocomplete(state -> {
-    /* Get the textArg's value that is an autocompleted StringArgument /*
+    /* Get the textArg's value that is an autocompleted StringArgument */
     String textArgValue = (String) state.getArgumentValues().get(textArg);
 
     /* The user can specify this firstly, therefore it can be null */
