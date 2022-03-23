@@ -49,7 +49,7 @@ Expects a datasource and searches for values in it based on the user input and t
 Settings:
 - [`ignoreCase()`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/type/SearchAutocomplete.html#ignoreCase()): Ignores the case when searching for strings (This only can be used with `STRING` option types)
 - [`limit(int)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/type/SearchAutocomplete.html#limit(int)): limits the displayed number of result
-- [`minCharToSearch`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/type/SearchAutocomplete.html#minCharToSearch(int)): Sets the minimum number of characters that the input's lenght has to be
+- [`minCharToSearch(int)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/type/SearchAutocomplete.html#minCharToSearch(int)): Sets the minimum number of characters that the input's lenght has to be
 - [`sort(SortType)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/type/SearchAutocomplete.html#sort(me.s3ns3iw00.jcommands.argument.autocomplete.type.SearchAutocomplete.SortType)): Sorts the result by the type (`ASCENDING` or `DESCENDING`)
 
 Usage:
