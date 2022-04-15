@@ -15,7 +15,7 @@ Autocomplete autocomplete = new Autocomplete(
 ```
 
 ## Conditional autocomplete
-Returns choices based on a custom condition. Expects a list of [`Choice`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/util/Choice.html) based on condition(s), and for that it gives the current state of the autocomplete that contains the following data:
+Returns choices based on a custom condition. Expects a list of [`Choice`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/util/Choice.html) based on condition(s), and for that it gives the current state of the autocomplete that is an instance of [AutocompleteState](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/AutocompleteState.html), that contains the following data:
 - The command,
 - sender,
 - channel if presents,
