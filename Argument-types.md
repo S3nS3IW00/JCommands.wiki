@@ -66,6 +66,11 @@ The following table shows all the pre-written arguments and its result that can 
             <td align="center">A role mention</td>
             <td align="center">The mentioned <a href="https://docs.javacord.org/api/v/3.3.2/org/javacord/api/entity/permission/Role.html">Role</a></td>
         </tr>
+        <tr>
+            <th align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/AttachmentArgument.html">AttachmentArgument</a></th>
+            <td align="center">An attachment<br>The file's size can be limited with <a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/AttachmentArgument.html#setMaxSize(java.lang.Integer)">setMaxSize(Integer)</a> and <a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/AttachmentArgument.html#setMaxSizeInMB(java.lang.Double)">setMaxSizeInMB(Double)</a><br>The valid file extensions can be limited with <a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/AttachmentArgument.html#setValidExtensions(java.lang.String...)">setValidExtensions(String...)</a></td>
+            <td align="center">The uploaded <a href="https://javadoc.io/static/org.javacord/javacord-api/3.7.0/org/javacord/api/entity/Attachment.html">Attachment</a></td>
+        </tr>
     </tbody>
 </table>
 
