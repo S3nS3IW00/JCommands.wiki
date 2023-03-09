@@ -5,8 +5,6 @@
 - [Events](https://github.com/S3nS3IW00/JCommands/wiki/Events)
   - [CommandActionEvent](https://github.com/S3nS3IW00/JCommands/wiki/CommandActionEvent)
   - [ArgumentMismatchEvent](https://github.com/S3nS3IW00/JCommands/wiki/ArgumentMismatchEvent)
-  - [BadCategoryEvent](https://github.com/S3nS3IW00/JCommands/wiki/BadCategoryEvent)
-  - [BadChannelEvent](https://github.com/S3nS3IW00/JCommands/wiki/BadChannelEvent)
 - [Builder](https://github.com/S3nS3IW00/JCommands/wiki/Command-builder)
 - [Registering](https://github.com/S3nS3IW00/JCommands/wiki/Registering-command)
 # [Argument](https://github.com/S3nS3IW00/JCommands/wiki/Argument)
