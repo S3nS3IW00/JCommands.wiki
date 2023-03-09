@@ -21,9 +21,6 @@ comboArgument.addChoice("blue", 2);
 ## Input argument
 Argument that accepts a specific type of input. The possible types of the input can be found [here](https://docs.javacord.org/api/v/3.4.0/org/javacord/api/interaction/SlashCommandOptionType.html). The return value can be literally anything, but for types that do not supported by default by JCommands require a custom [converter](https://github.com/S3nS3IW00/JCommands/wiki/Converters). The types supported by default can be found [here](https://github.com/S3nS3IW00/JCommands/wiki/Converters#list-of-the-default-converters).
 
-Input argument can be marked as optional with [`InputArgument#setOptional()`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html#setOptional()) method. Optional arguments must be the last in the list of arguments, so non-optional argument cannot be added after an optional argument.
-> Arguments array in action listener does not contain the optional argument that has not been specified.
-
 There are one main type of input arguments: [`ValueArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ValueArgument.html)
 
 ### Value argument
@@ -71,3 +68,11 @@ The following table shows all the pre-written arguments and its result that can 
         </tr>
     </tbody>
 </table>
+
+## Optionality
+[`InputArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html) and [`ComboArgument`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ComboArgument.html) can be marked as optional with [`Optionality#setOptional()`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/ability/Optionality.html#setOptional()) method. Optional arguments must be the last in the list of arguments, so non-optional argument cannot be added after an optional argument. Optional arguments return as an empty [`Optional<T>`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html) or with the value in it in the action event.
+
+Getting optional argument in action listener:
+```java
+Optional<Attachment> attachment = event.getArguments()[0];
+```
