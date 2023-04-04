@@ -8,8 +8,7 @@ NumberArgument<Long> yearArgument = new NumberArgument<>("year", "Year of the da
 NumberArgument<Long> monthArgument = new NumberArgument<>("month", "Month of the date", Long.class);
 NumberArgument<Long> dayArgument = new NumberArgument<>("day", "Day of the date", Long.class);
 
-// Make a concatenator that result's type is a Date and returns the arguments as a String
-// formatted to be able to get parsed by date format in the converter
+// Make a concatenator that result's type is a Date and returns the arguments as a parsed Date
 Concatenator dateConcatenator = new Concatenator(Date.class) {
     @Override
     public Object concatenate(ArgumentResult... results) {
