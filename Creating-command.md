@@ -2,7 +2,7 @@ To create a command you have to create a new instance of [`ServerCommand`](https
 
 ## Example
 
-Let's create a command with 'example' name:
+Let's create a command with `example` name:
 ```java
 ServerCommand command = new ServerCommand("example", "This is the description");
 ```
