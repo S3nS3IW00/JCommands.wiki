@@ -5,6 +5,7 @@ To add argument to the command: [`Command#addArgument(Argument...)`](https://s3n
 Command is like a tree, that means every argument is a branch of the tree. Arguments with `SUB_COMMAND` or `SUB_COMMAND_GROUP` type can have more branches (aka arguments), but not every type of arguments. Argument can be added to sub commands with [`SubArgument#addArgument(Argument)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/SubArgument.html#addArgument(T))
 
 ## Sub arguments
+One of the main argument types. The [`SubArgument<T, R>`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/SubArgument.html) is an abstract class with two generic type. The `T` must be an extension of [`Argument<O>`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/Argument.html) class, since it tells which type of argument can be added to the argument. The `R` is the result type of the argument.
 
 According to Discord's limitations, not every type of argument can hold any type of argument. In JCommands there are 2 types of argument that can hold other arguments:
 <table>
@@ -24,7 +25,7 @@ According to Discord's limitations, not every type of argument can hold any type
 <tr>
 <td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/ConstantArgument.html">ConstantArgument</a></td>
 <td align="center">Only these can contain arguments<br>that accepts some type of user input</td>
-<td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html">InputArgument</a></td>
+<td align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/InputArgument.html">InputArgument&lt;I, O></a></td>
 </tr>
 </tbody>
 </table>
