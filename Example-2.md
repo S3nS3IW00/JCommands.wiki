@@ -1,4 +1,4 @@
-This example shows you how to work with concatenators and why they are useful. It makes a command with a year, month and a day [input argument](https://github.com/S3nS3IW00/JCommands/wiki/Argument-types#input-argument) with number type and [concatenates](https://github.com/S3nS3IW00/JCommands/wiki/Concatenation) them with a custom concatenator into a date with a [converter](https://github.com/S3nS3IW00/JCommands/wiki/Converters). It uses [this](https://github.com/S3nS3IW00/JCommands/blob/master/src/test/java/me/s3ns3iw00/jcommands/person/converter/DateConverter.java) converter, so it needs to be [registered](https://github.com/S3nS3IW00/JCommands/wiki/Converters#registering-converter) before using the command.
+This example shows you how to work with concatenators and why they are useful. It makes a command with a year, month and a day [input argument](https://github.com/S3nS3IW00/JCommands/wiki/Argument-types#input-argument) with number type and [concatenates](https://github.com/S3nS3IW00/JCommands/wiki/Concatenation) them with a custom concatenator into a date.
 
 ## Code
 ```java
@@ -13,7 +13,7 @@ NumberArgument<Long> dayArgument = new NumberArgument<»("day", "Day of the date
 Concatenator dateConcatenator = new Concatenator(Date.class) {
     @Override
     public Object concatenate(ArgumentResult... results) {
-        return Arrays.stream(results).map(result -> result.get().toString()).collect(Collectors.joining("-"));
+        return new SimpleDateFormat("yyyy-MM-dd").parse(Arrays.stream(results).map(result -> result.get().toString()).collect(Collectors.joining("-")));
     }
 };
 
