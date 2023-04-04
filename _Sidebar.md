@@ -10,7 +10,7 @@
 # [Argument](https://github.com/S3nS3IW00/JCommands/wiki/Argument)
 - [Types](https://github.com/S3nS3IW00/JCommands/wiki/Argument-types)
 - [Converters](https://github.com/S3nS3IW00/JCommands/wiki/Converters)
-- [Creating custom](https://github.com/S3nS3IW00/JCommands/wiki/Creating-custom-argument)
+- [Validation](https://github.com/S3nS3IW00/JCommands/wiki/Validation)
 - [Concatenation](https://github.com/S3nS3IW00/JCommands/wiki/Concatenation)
 - [Autocomplete](https://github.com/S3nS3IW00/JCommands/wiki/Autocomplete)
 ---
