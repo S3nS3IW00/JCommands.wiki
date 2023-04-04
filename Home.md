@@ -1,1 +1,19 @@
-Welcome to the JCommands wiki!
+# Table of contents
+## [Command](https://github.com/S3nS3IW00/JCommands/wiki/Command)
+- [Creating](https://github.com/S3nS3IW00/JCommands/wiki/Creating-command)
+- [Limitations](https://github.com/S3nS3IW00/JCommands/wiki/Command-limitations)
+- [Responding](https://github.com/S3nS3IW00/JCommands/wiki/Command-responder)
+- [Events](https://github.com/S3nS3IW00/JCommands/wiki/Events)
+  - [CommandActionEvent](https://github.com/S3nS3IW00/JCommands/wiki/CommandActionEvent)
+  - [ArgumentMismatchEvent](https://github.com/S3nS3IW00/JCommands/wiki/ArgumentMismatchEvent)
+- [Builder](https://github.com/S3nS3IW00/JCommands/wiki/Command-builder)
+- [Registering](https://github.com/S3nS3IW00/JCommands/wiki/Registering-command)
+## [Argument](https://github.com/S3nS3IW00/JCommands/wiki/Argument)
+- [Types](https://github.com/S3nS3IW00/JCommands/wiki/Argument-types)
+- [Converters](https://github.com/S3nS3IW00/JCommands/wiki/Converters)
+- [Validation](https://github.com/S3nS3IW00/JCommands/wiki/Validation)
+- [Concatenation](https://github.com/S3nS3IW00/JCommands/wiki/Concatenation)
+- [Autocomplete](https://github.com/S3nS3IW00/JCommands/wiki/Autocomplete)
+---
+- [Example 1](https://github.com/S3nS3IW00/JCommands/wiki/Example-1)
+- [Example 2](https://github.com/S3nS3IW00/JCommands/wiki/Example-2)
