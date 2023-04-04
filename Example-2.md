@@ -2,7 +2,7 @@ This example shows you how to work with concatenators and why they are useful. I
 
 ## Code
 ```java
-// Create the command and arguments without any limitation for now
+// Create the command and arguments without any validation for now
 ServerCommand dateCommand = new ServerCommand("date", "Constructs a date");
 NumberArgument<Long> yearArgument = new NumberArgument<>("year", "Year of the date", Long.class);
 NumberArgument<Long> monthArgument = new NumberArgument<>("month", "Month of the date", Long.class);
