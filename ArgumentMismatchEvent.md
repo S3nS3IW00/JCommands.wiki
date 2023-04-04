@@ -1,4 +1,4 @@
-This [event](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/event/type/ArgumentMismatchEvent.html) gets triggered when an argument usage was invalid. For example the pattern does not match the user input.
+This [event](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/event/type/ArgumentMismatchEvent.html) gets triggered when then input was invalid for the argument. For example the pattern does not match the user input.
 
 It contains the following information in addition to the base event:
 - the argument that's usage was not valid
