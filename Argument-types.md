@@ -38,7 +38,7 @@ The following table shows all the pre-written arguments and its result that can 
 <table>
     <thead>
         <tr>
-            <th align="center"></th>
+            <th align="center">Argument</th>
             <th align="center">Valid values</th>
             <th align="center">Result</th>
         </tr>
