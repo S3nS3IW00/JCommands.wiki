@@ -51,8 +51,8 @@ The following table shows all the pre-written arguments and its result that can 
         </tr>
         <tr>
             <th align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/NumberArgument.html">NumberArgument&lt;O></a></th>
-            <td align="center">Integer<br>The value can be limited with <a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/validator/type/NumberPredicate.html">NumberPredicate</a> method.</td>
-            <td align="center">The exact value as integer</td>
+            <td align="center">Long<br>The value can be limited with <a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/validator/type/NumberPredicate.html">NumberPredicate</a> method.</td>
+            <td align="center">The exact value as long</td>
         </tr>
         <tr>
             <th align="center"><a href="https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/type/URLArgument.html">URLArgument</a></th>
