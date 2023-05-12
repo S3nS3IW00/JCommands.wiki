@@ -6,7 +6,7 @@ Concatenator's result also can be converted with [`Concatenator#convertResult(Ar
 
 There are two types of concatenators in this resource by default:
 - [`StringConcatenator<R>`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/concatenation/type/StringConcatenator.html)
-- [`TypeConcatenator<R>`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/concatenation/type/TypeConcatenator.html)
+- [`TypeConcatenator<C, R>`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/concatenation/type/TypeConcatenator.html)
 
 ## String concatenator
 Concatenates the values into a String separated with a delimiter. It takes just the delimiter as parameter that is a string value.
