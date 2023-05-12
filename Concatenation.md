@@ -2,6 +2,8 @@ This is for to concatenate arguments' value into a single value with a concatena
 
 Optional arguments do not get concatenated when they are not set. Values that gets concatenated gets replaced in the action listener with the result of the concatenation process.
 
+Concatenator's result also can be converted with [`Concatenator#convertResult(ArgumentResultConverter<C, R>)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/concatenation/Concatenator.html#convertResult(me.s3ns3iw00.jcommands.argument.converter.ArgumentResultConverter)) method. More info about converters can be found [here](https://github.com/S3nS3IW00/JCommands/wiki/Converters).
+
 There are two types of concatenators in this resource by default:
 - [`StringConcatenator<R>`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/concatenation/type/StringConcatenator.html)
 - [`TypeConcatenator<R>`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/concatenation/type/TypeConcatenator.html)
