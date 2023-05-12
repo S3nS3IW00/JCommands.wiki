@@ -2,6 +2,8 @@ This example shows you how to work with concatenators and why they are useful. I
 
 ## Code
 ```java
+SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd");
+
 // Create the command and arguments without any validation for now
 ServerCommand dateCommand = new ServerCommand("date", "Constructs a date");
 NumberArgument<Long> yearArgument = new NumberArgument<>("year", "Year of the date", Long.class);
@@ -9,10 +11,14 @@ NumberArgument<Long> monthArgument = new NumberArgument<>("month", "Month of the
 NumberArgument<Long> dayArgument = new NumberArgument<>("day", "Day of the date", Long.class);
 
 // Make a concatenator that result's type is a Date and returns the arguments as a parsed Date
-Concatenator dateConcatenator = new Concatenator(Date.class) {
+Concatenator<Date, Date> dateConcatenator = new Concatenator<>(Date.class) {
     @Override
-    public Object concatenate(ArgumentResult... results) {
-        return new SimpleDateFormat("yyyy-MM-dd").parse(Arrays.stream(results).map(result -> result.get().toString()).collect(Collectors.joining("-")));
+    public Date concatenate(Object... results) {
+      try {
+        return sdf.parse(Arrays.stream(results).map(Object::toString).collect(Collectors.joining("-")));
+      } catch (ParseException e) {
+        throw new RuntimeException(e);
+      }
     }
 };
 
@@ -24,7 +30,7 @@ dateCommand.setOnAction(event -> {
     Date date = event.getArguments()[0].get();
 
     event.getResponder().respondNow()
-            .setContent(DateConverter.DATE_FORMAT.format(date))
+            .setContent(sdf.format(date))
             .respond();
 });
 
