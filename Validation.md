@@ -30,7 +30,7 @@ argument.getArgumentValidator().when(RegexPredicate.notValidFor("\\d+"))
 ```
 
 ### StringLengthPredicate
-This [`predicate`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/validator/type/StringLengthPredicate.html) contains methods to validate a `String` input type argument by its length.
+This [predicate](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/validator/type/StringLengthPredicate.html) contains methods to validate a `String` input type argument by its length.
 
 ### NumberPredicate
-This [`predicate`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/validator/type/NumberPredicate.html) contains methods to validate a `Long` input type argument.
+This [predicate](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/validator/type/NumberPredicate.html) contains methods to validate a `Long` input type argument.
