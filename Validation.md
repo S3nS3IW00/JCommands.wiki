@@ -17,7 +17,7 @@ argument.getArgumentValidator().when(value -> value.length() < 8 || value.length
 Custom predicates that can be used to create more complex validations. Custom predicate can be created with implementing the [`ArgumentPredicate<T>`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/validator/ArgumentPredicate.html) functional interface with the input type as generic parameter.
 
 ### RegexPredicate
-As its name shows [`this`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/validator/type/RegexPredicate.html) can be used to validate a `String` input type argument by a regex pattern.
+As its name shows [this](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/validator/type/RegexPredicate.html) can be used to validate a `String` input type argument by a regex pattern.
 
 For example this argument accepts only numbers:
 ```java
