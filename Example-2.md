@@ -4,11 +4,26 @@ This example shows you how to work with concatenators and why they are useful. I
 ```java
 SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd");
 
-// Create the command and arguments without any validation for now
+// Create the command and arguments
 ServerCommand dateCommand = new ServerCommand("date", "Constructs a date");
-NumberArgument<Long> yearArgument = new NumberArgument<>("year", "Year of the date", Long.class);
-NumberArgument<Long> monthArgument = new NumberArgument<>("month", "Month of the date", Long.class);
-NumberArgument<Long> dayArgument = new NumberArgument<>("day", "Day of the date", Long.class);
+StringArgument<String> yearArgument = new StringArgument<>("year", "Year of the date", String.class);
+yearArgument.getArgumentValidator().when(RegexPredicate.notValidFor("\\d{4}")).thenRespond(event -> {
+    event.getResponder().respondNow()
+            .setContent("Year must be 4 digit!")
+            .respond();
+});
+StringArgument<String> monthArgument = new StringArgument<>("month", "Month of the date", String.class);
+monthArgument.getArgumentValidator().when(RegexPredicate.notValidFor("\\d{2}")).thenRespond(event -> {
+    event.getResponder().respondNow()
+            .setContent("Month must be 2 digit!")
+            .respond();
+});
+StringArgument<String> dayArgument = new StringArgument<>("day", "Day of the date", String.class);
+dayArgument.getArgumentValidator().when(RegexPredicate.notValidFor("\\d{2}")).thenRespond(event -> {
+    event.getResponder().respondNow()
+            .setContent("Day must be 2 digit!")
+            .respond();
+});
 
 // Make a concatenator that result's type is a Date and returns the arguments as a parsed Date
 Concatenator<Date, Date> dateConcatenator = new Concatenator<>(Date.class) {
