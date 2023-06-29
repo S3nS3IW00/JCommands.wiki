@@ -4,7 +4,7 @@ A [class](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/C
 There are two types of responses:
 - immediately response
 - late response
-- [modal response](https://javacord.org/wiki/basic-tutorials/interactions/responding.html#responding-with-a-modal)
+- modal response
 
 ### Immediately response
 This can be used when the response does not take more than `3 seconds`. So basically for responding to errors this could be a good choice.
@@ -33,3 +33,10 @@ event.getResponder().respondLater().thenAccept(updater -> {
 });
 ```
 > Late response also can be sent for only the user with [`CommandResponder#respondLaterEphemeral()`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandResponder.html#respondLaterEphemeral()) method.
+
+### Modal response
+A modal can be opened in a response to the command usage. More info about modals can be found [here](https://javacord.org/wiki/basic-tutorials/interactions/responding.html#responding-with-a-modal).
+```java
+event.getResponder().respondWithModal("modalId","Modal Title",
+    ActionRow.of(TextInput.create(TextInputStyle.SHORT, "text_input_id", "This is a Text Input Field")));
+```
