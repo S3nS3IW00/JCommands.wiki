@@ -35,8 +35,11 @@ event.getResponder().respondLater().thenAccept(updater -> {
 > Late response also can be sent for only the user with [`CommandResponder#respondLaterEphemeral()`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandResponder.html#respondLaterEphemeral()) method.
 
 ### Modal response
-A modal can be opened in a response to the command usage. More info about modals can be found [here](https://javacord.org/wiki/basic-tutorials/interactions/responding.html#responding-with-a-modal).
+A modal can be opened in a response to the command usage. Since this resource does not have any specific about modals, more info can be found [here](https://javacord.org/wiki/basic-tutorials/interactions/responding.html#responding-with-a-modal).
+
+For example:
 ```java
 event.getResponder().respondWithModal("modalId","Modal Title",
     ActionRow.of(TextInput.create(TextInputStyle.SHORT, "text_input_id", "This is a Text Input Field")));
 ```
+<img width="455" alt="Képernyőfotó 2023-06-29 - 9 42 22" src="https://github.com/S3nS3IW00/JCommands/assets/22691959/78b18689-6ba8-497e-b86b-6d824d6e61e2">
