@@ -1,4 +1,4 @@
-If an argument's input type is different than its result type, it needs to be converted to the result type. By default, JCommands can convert to `Boolean`, `Byte`, `Short`, `Integer`, `Long`, `Float`, `Double` and `Matcher` from `String` by parsing the value, but for other conversions, a custom converter has to be registered.
+If an argument's input type is different than its result type, it needs to be converted to the result type. By default, JCommands can convert to `Boolean`, `Byte`, `Short`, `Integer`, `Long`, `Float` and `Double` from `String` by parsing the value, but for other conversions, a custom converter has to be registered.
 
 ## Creating converter
 To create a converter an instance of [`ArgumentResultConverter<F, T>`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/converter/ArgumentResultConverter.html) object or a class that implements this interface has to be created. The class has two generic types, the `F` is the type of the input, and the `T` is the type of the result.
