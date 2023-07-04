@@ -7,7 +7,7 @@ Command is like a tree, that means every argument is a branch of the tree. Argum
 ## Sub arguments
 One of the main argument types. The [`SubArgument<T, R>`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/SubArgument.html) is an abstract class with two generic type. The `T` must be an extension of [`Argument<O>`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/Argument.html) class, since it tells which type of argument can be added to the argument. The `R` is the result type of the argument.
 
-According to Discord's limitations, not every type of argument can hold any type of argument. In JCommands there are 2 types of argument that can hold other arguments:
+According to Discord's limitations, not every type of argument can contain any type of argument. In JCommands there are 2 types of argument that can contain other arguments:
 <table>
 <thead>
 <tr>
