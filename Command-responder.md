@@ -1,7 +1,7 @@
 A [class](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/CommandResponder.html) that takes out the necessary methods from Javacord's implementation to be able to send a response to the command. An instance of this can be found in every event.
 
 ## Responding
-There are two types of responses:
+There are three types of responses:
 - immediately response
 - late response
 - modal response
