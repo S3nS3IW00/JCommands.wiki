@@ -61,7 +61,7 @@ SearchAutocomplete autocomplete = new SearchAutocomplete(SearchAutocomplete.Sear
 ```
 
 ## Adding to autocomplete to argument
-For that [`Autocompletable#addAutocomplete(Autocomplete)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/ability/Autocompletable.html#addAutocomplete(me.s3ns3iw00.jcommands.argument.autocomplete.Autocomplete)) method have to be used with an [`Autocomplete`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/Autocomplete.html) as parameter:
+For that [`AutocompletableInputArgument#addAutocomplete(Autocomplete)`](https://javadoc.io/static/io.github.s3ns3iw00/jcommands/7.0.0/me/s3ns3iw00/jcommands/argument/AutocompletableInputArgument.html#addAutocomplete(me.s3ns3iw00.jcommands.argument.autocomplete.Autocomplete)) method has to be used with an [`Autocomplete`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/autocomplete/Autocomplete.html) as parameter:
 ```java
 autocompletable.addAutocomplete(autocomplete);
 ```
