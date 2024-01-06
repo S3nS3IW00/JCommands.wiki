@@ -5,11 +5,11 @@ It contains the following information in addition to the base event:
 - a list of [`ArgumentResult`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/argument/ArgumentResult.html) that contains the result of the arguments that the user specified
 
 ## Register event
-This event belongs to command, and it can be registered with [`Command#setOnAction(CommandActionEventListener)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#setOnAction(me.s3ns3iw00.jcommands.event.listener.CommandActionEventListener)) with a [`CommandActionEventListener`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/event/listener/CommandActionEventListener.html) as parameter.
+This event belongs to command and argument aswell, and it can be registered with [`Command#setOnAction(CommandActionEventListener)`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/Command.html#setOnAction(me.s3ns3iw00.jcommands.event.listener.CommandActionEventListener)) or [`SubArgument#setOnAction(CommandEventListener)`](https://javadoc.io/static/io.github.s3ns3iw00/jcommands/8.0.0/me/s3ns3iw00/jcommands/argument/SubArgument.html#setOnAction(me.s3ns3iw00.jcommands.event.listener.CommandActionEventListener)) with a [`CommandActionEventListener`](https://s3ns3iw00.github.io/JCommands/javadoc/me/s3ns3iw00/jcommands/event/listener/CommandActionEventListener.html) as parameter.
 
 This can be done by the following way:
 ```java
-command.setOnAction(event -> {
+commandOrSubArgument.setOnAction(event -> {
     //...
 });
 ```
