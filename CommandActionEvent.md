@@ -13,3 +13,8 @@ commandOrSubArgument.setOnAction(event -> {
     //...
 });
 ```
+
+## Good to know
+- When a listener registered in an argument only results after the argument included in the event
+- All of the registered listeners in the same scope get triggered, command's listener is the last
+- The first triggered listener that has a response will respond to the command, all other responders will be ignored
