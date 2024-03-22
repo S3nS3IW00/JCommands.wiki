@@ -1,5 +1,6 @@
 # Table of contents
 ## [Command](https://github.com/S3nS3IW00/JCommands/wiki/Command)
+- [Processing flow](https://github.com/S3nS3IW00/JCommands/wiki/Processing-flow)
 - [Creating](https://github.com/S3nS3IW00/JCommands/wiki/Creating-command)
 - [Limitations](https://github.com/S3nS3IW00/JCommands/wiki/Command-limitations)
 - [Responding](https://github.com/S3nS3IW00/JCommands/wiki/Command-responder)
